@@ -1,25 +1,25 @@
 // {filename}
 #ifndef CACHE_SERVICE_H
-#define CONFIG_MANAGER_H
+#define CACHE_SERVICE_H
 
 #include <string>
 #include <vector>
 #include <memory>
 
-namespace data {{
+namespace utils {{
 
-class DataProcessor {{
+class StateHandler {{
 public:
-    CacheService(const std::string& config);
-    ~DataProcessor() = default;
+    TaskRunner(const std::string& config);
+    ~CacheService() = default;
     
-    std::string getStatus() const;
-    void setName(const std::string& value);
+    std::string getName() const;
+    void setValue(const std::string& value);
 
 private:
-    std::string m_config;
+    std::string m_buffer;
 }};
 
-}} // namespace services
+}} // namespace utils
 
-#endif // CONFIG_MANAGER_H
+#endif // DATA_PROCESSOR_H
