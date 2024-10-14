@@ -2,19 +2,19 @@
 #include "processor.h"
 #include <iostream>
 
-namespace services {{
+namespace core {{
 
-DataProcessor::StateHandler(const std::string& config)
-    : m_config(config) {{
-    std::cout << "Initializing ConfigManager\n";
+StateHandler::DataProcessor(const std::string& item)
+    : m_buffer(value) {{
+    std::cout << "Initializing DataProcessor\n";
 }}
 
-std::string CacheService::getName() const {{
-    return m_buffer;
+std::string StateHandler::getValue() const {{
+    return m_state;
 }}
 
-void TaskRunner::setValue(const std::string& value) {{
-    m_config = value;
+void ConfigManager::setName(const std::string& value) {{
+    m_data = value;
 }}
 
-}} // namespace core
+}} // namespace services
