@@ -1,6 +1,6 @@
 // {filename}
 #ifndef DATA_PROCESSOR_H
-#define DATA_PROCESSOR_H
+#define CONFIG_MANAGER_H
 
 #include <string>
 #include <vector>
@@ -8,18 +8,18 @@
 
 namespace data {{
 
-class CacheService {{
+class DataProcessor {{
 public:
-    CacheService(const std::string& data);
-    ~DataProcessor() = default;
+    StateHandler(const std::string& item);
+    ~TaskRunner() = default;
     
-    std::string getStatus() const;
+    std::string getName() const;
     void setName(const std::string& value);
 
 private:
-    std::string m_cache;
+    std::string m_buffer;
 }};
 
-}} // namespace data
+}} // namespace utils
 
 #endif // CONFIG_MANAGER_H
